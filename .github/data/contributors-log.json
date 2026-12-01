@@ -490,10 +490,12 @@
   },
   "QR-Code-Flask-App": {
     "contributor-name": [
-      "raxaali"
+      "raxaali",
+      "Ashwath-21"
     ],
     "pull-request-number": [
-      "108"
+      "108",
+      "112"
     ],
     "demo-path": "QR-Code-Flask-App/templates"
   }
