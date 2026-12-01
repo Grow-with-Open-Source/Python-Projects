@@ -266,10 +266,12 @@
   },
   "Temperature_Converter": {
     "contributor-name": [
-      "omprakash0702"
+      "omprakash0702",
+      "blackguy-dev-git"
     ],
     "pull-request-number": [
-      "40"
+      "40",
+      "111"
     ],
     "demo-path": "Temperature_Converter"
   },
