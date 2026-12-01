@@ -498,5 +498,14 @@
       "112"
     ],
     "demo-path": "QR-Code-Flask-App/templates"
+  },
+  "Network_Port_Scanner": {
+    "contributor-name": [
+      "ehsanullahfarhan45-cloud"
+    ],
+    "pull-request-number": [
+      "113"
+    ],
+    "demo-path": "https://github.com/Grow-with-Open-Source/Python-Projects/tree/main/Network_Port_Scanner"
   }
 }
